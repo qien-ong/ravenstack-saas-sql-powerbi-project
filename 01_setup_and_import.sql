@@ -86,11 +86,11 @@ CREATE TABLE churn_events (
 );
 
 -- Import CSVs in foreign-key dependency order
-\copy accounts FROM 'C:/Users/qieno/Documents/SaaS_Dataset/ravenstack_accounts.csv' WITH (FORMAT csv, HEADER true, NULL '');
-\copy subscriptions FROM 'C:/Users/qieno/Documents/SaaS_Dataset/ravenstack_subscriptions.csv' WITH (FORMAT csv, HEADER true, NULL '');
-\copy feature_usage (usage_id, subscription_id, usage_date, feature_name, usage_count, usage_duration_secs, error_count, is_beta_feature) FROM 'C:/Users/qieno/Documents/SaaS_Dataset/ravenstack_feature_usage.csv' WITH (FORMAT csv, HEADER true, NULL '');
-\copy support_tickets FROM 'C:/Users/qieno/Documents/SaaS_Dataset/ravenstack_support_tickets.csv' WITH (FORMAT csv, HEADER true, NULL '');
-\copy churn_events FROM 'C:/Users/qieno/Documents/SaaS_Dataset/ravenstack_churn_events.csv' WITH (FORMAT csv, HEADER true, NULL '');
+\copy accounts FROM 'C:/Users/<your_user>/Documents/SaaS_Dataset/ravenstack_accounts.csv' WITH (FORMAT csv, HEADER true, NULL '');
+\copy subscriptions FROM 'C:/Users/<your_user>/Documents/SaaS_Dataset/ravenstack_subscriptions.csv' WITH (FORMAT csv, HEADER true, NULL '');
+\copy feature_usage (usage_id, subscription_id, usage_date, feature_name, usage_count, usage_duration_secs, error_count, is_beta_feature) FROM 'C:/Users/<your_user>/Documents/SaaS_Dataset/ravenstack_feature_usage.csv' WITH (FORMAT csv, HEADER true, NULL '');
+\copy support_tickets FROM 'C:/Users/<your_user>/Documents/SaaS_Dataset/ravenstack_support_tickets.csv' WITH (FORMAT csv, HEADER true, NULL '');
+\copy churn_events FROM 'C:/Users/<your_user>/Documents/SaaS_Dataset/ravenstack_churn_events.csv' WITH (FORMAT csv, HEADER true, NULL '');
 
 -- Convert satisfaction_score from 4.0/5.0 to clean SMALLINT (1-5)
 ALTER TABLE support_tickets

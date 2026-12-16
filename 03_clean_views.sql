@@ -38,6 +38,7 @@ CREATE OR REPLACE VIEW feature_usage_clean AS
 SELECT
     f.id AS usage_id,
     f.subscription_id,
+    s.account_id,
     f.usage_date,
     INITCAP(REPLACE(TRIM(f.feature_name), '_', ' ')) AS feature_name,
     f.usage_count,

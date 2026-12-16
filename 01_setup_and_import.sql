@@ -1,7 +1,7 @@
 -- RavenStack SaaS Dataset: Schema Creation & CSV Import Script
 -- Database: saas_project (PostgreSQL 19)
 -- Run with:
---   & "C:\Program Files\PostgreSQL\19\bin\psql.exe" -h localhost -U postgres -d saas_project -v ON_ERROR_STOP=1 -f "c:\Users\qieno\Documents\SaaS_Dataset\setup_and_import.sql"
+--   & "C:\Program Files\PostgreSQL\19\bin\psql.exe" -h localhost -U postgres -d saas_project -v ON_ERROR_STOP=1 -f "c:\Users\<your_user>\Documents\SaaS_Dataset\setup_and_import.sql"
 
 BEGIN;
 
